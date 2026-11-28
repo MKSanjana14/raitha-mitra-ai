@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --rm-primary: #166534;
+  --rm-primary-hover: #14532d;
+  --rm-secondary: #22c55e;
+  --rm-light-green: #dcfce7;
+  --rm-bg: #f8faf7;
+  --rm-white: #ffffff;
+  --rm-text: #172b1f;
+  --rm-text-muted: #647067;
+  --rm-border: #e5ede5;
+  --rm-warning: #f59e0b;
+  --rm-error: #dc2626;
+  --font-sans: 'Inter', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    font-family: var(--font-sans);
+    color: var(--rm-text);
+    background-color: var(--rm-bg);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-color: var(--rm-bg);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-sans);
+    color: var(--rm-text);
+    line-height: 1.25;
+  }
+
+  :where(a, button, input, select, textarea):focus-visible {
+    outline: 2px solid var(--rm-primary);
+    outline-offset: 2px;
+  }
+
+  input,
+  select,
+  textarea {
+    font: inherit;
+    font-size: max(1rem, 1em);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  inset-block-start: -3rem;
+  inset-inline-start: 1rem;
+  z-index: 60;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--rm-primary);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  inset-block-start: 1rem;
+}
+
+.hero-heading {
+  font-size: clamp(1.9rem, 1.35rem + 2.3vw, 3.1rem);
+  letter-spacing: -0.025em;
+}
+
+.page-heading {
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.15rem);
+  letter-spacing: -0.02em;
+}
