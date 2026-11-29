@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+// Core UI pages, routing, and API integration for Raitha Mitra AI
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check, RefreshCw } from 'lucide-react';
 
