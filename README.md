@@ -229,3 +229,16 @@ cd backend
 cd frontend
 npm test
 ```
+
+---
+
+## 16. Team & Contributions
+
+| Member | GitHub | Track | Key Contributions |
+| :--- | :--- | :--- | :--- |
+| **Sanjana M K** | [@MKSanjana14](https://github.com/MKSanjana14) | Database, Data Ingestion & Regional Analytics | SQLAlchemy models (`crop.py`), Alembic migrations, seed data for 31 Karnataka districts, DES/APY CSV importer (`csv_importer.py`), and district analytics service (`district_service.py`). |
+| **Bhavana** | [@Bhavana2324](https://github.com/Bhavana2324) | Recommendation Engine, REST API & Backend Tests | Configurable suitability scoring engine & +1 smart crop rotation validation (`recommendation.py`), Pydantic v2 schemas, FastAPI `/api/*` routes (`routes.py`), and Pytest suite. |
+| **Bhagyalaxmi** | [@Bhagyalaxmi47](https://github.com/Bhagyalaxmi47) | Frontend Core UI, Pages & API Integration | App routing (`App.tsx`), REST API client (`api.ts`), TypeScript types, reusable UI components, and `HomePage`, `RecommendationPage`, `ResultsPage`, `CropDetailsPage`, `AboutPage`. |
+| **Lahari** | [@lahari27-22](https://github.com/lahari27-22) | Regional Explorer, Localization (i18n) & Frontend QA | Karnataka 31-district `RegionalExplorerPage`, English & Kannada i18n (`en.json`, `kn.json`, `LanguageSwitcher`), Vitest + RTL test suite, and project documentation. |
+
+For branch workflow and file-level ownership, see [CONTRIBUTING.md](CONTRIBUTING.md).
