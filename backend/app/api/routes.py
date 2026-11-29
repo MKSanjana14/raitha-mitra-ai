@@ -1,4 +1,5 @@
 """FastAPI REST endpoints for Raitha Mitra AI."""
+# Endpoints for soil types, seasons, districts, crops, and recommendations
 
 from typing import Literal
 
