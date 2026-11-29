@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     app_tagline: str = "Your Smart Farming Companion"
     app_env: str = "development"
     database_url: str = "sqlite:///./raitha_mitra_ai.db"
-    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
+    cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173,https://raitha-mitra-ai-1.onrender.com"
 
     # Configurable recommendation scoring weights (sum must equal 100).
     # Initial weights are illustrative assumptions requiring expert calibration
