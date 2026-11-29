@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+// Karnataka 31-district regional explorer and bilingual UI support
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import {
